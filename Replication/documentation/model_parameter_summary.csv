@@ -1,0 +1,4 @@
+model,total_params,head_params,head_tensors
+SmallCNN,268746,1290,"fc2.weight,fc2.bias"
+ResNet-8-GN,78042,650,"fc.weight,fc.bias"
+TinyCNN,608702,31806,"fc2.weight,fc2.bias"

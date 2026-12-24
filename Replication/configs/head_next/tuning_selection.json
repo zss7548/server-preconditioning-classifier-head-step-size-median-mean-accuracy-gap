@@ -1,0 +1,158 @@
+{
+  "written_at": "2026-12-04T23:45:00+08:00",
+  "score": "mean of the two seeds' unrounded validation-window means, rounds 410,420,...,500",
+  "tie_rule": "equal scores select the smaller learning rate",
+  "extension_rule": "if the best initial step is an endpoint, add one adjacent step by multiplying or dividing by 2, both seeds together, at most once",
+  "uses_main_test_metrics": false,
+  "cells": [
+    {
+      "server": "N_head_tensornorm",
+      "agg": "umean",
+      "grid": [
+        0.000625,
+        0.00125,
+        0.0025
+      ],
+      "scores": [
+        {
+          "step": 0.000625,
+          "seed_7001": 0.5672199785709381,
+          "seed_7002": 0.5546599924564362,
+          "mean": 0.5609399855136872,
+          "finite": true
+        },
+        {
+          "step": 0.00125,
+          "seed_7001": 0.5905999839305878,
+          "seed_7002": 0.5829799890518188,
+          "mean": 0.5867899864912033,
+          "finite": true
+        },
+        {
+          "step": 0.0025,
+          "seed_7001": 0.5636599838733674,
+          "seed_7002": 0.5672799944877625,
+          "mean": 0.5654699891805649,
+          "finite": true
+        }
+      ],
+      "chosen_step": 0.00125,
+      "on_boundary": false,
+      "extension_runs": 0,
+      "unresolved": false,
+      "matches_fixed_main_step": true
+    },
+    {
+      "server": "N_head_tensornorm",
+      "agg": "cwmed",
+      "grid": [
+        0.00125,
+        0.0025,
+        0.005
+      ],
+      "scores": [
+        {
+          "step": 0.00125,
+          "seed_7001": 0.5536799788475036,
+          "seed_7002": 0.5461199820041657,
+          "mean": 0.5498999804258347,
+          "finite": true
+        },
+        {
+          "step": 0.0025,
+          "seed_7001": 0.5629599869251252,
+          "seed_7002": 0.5597399920225143,
+          "mean": 0.5613499894738198,
+          "finite": true
+        },
+        {
+          "step": 0.005,
+          "seed_7001": 0.5284999817609787,
+          "seed_7002": 0.5246599793434144,
+          "mean": 0.5265799805521965,
+          "finite": true
+        }
+      ],
+      "chosen_step": 0.0025,
+      "on_boundary": false,
+      "extension_runs": 0,
+      "unresolved": false,
+      "matches_fixed_main_step": true
+    },
+    {
+      "server": "H_head_rn",
+      "agg": "umean",
+      "grid": [
+        0.0025,
+        0.005,
+        0.01
+      ],
+      "scores": [
+        {
+          "step": 0.0025,
+          "seed_7001": 0.4787999838590622,
+          "seed_7002": 0.47939999103546144,
+          "mean": 0.4790999874472618,
+          "finite": true
+        },
+        {
+          "step": 0.005,
+          "seed_7001": 0.49937998950481416,
+          "seed_7002": 0.49199998676776885,
+          "mean": 0.4956899881362915,
+          "finite": true
+        },
+        {
+          "step": 0.01,
+          "seed_7001": 0.45517998933792114,
+          "seed_7002": 0.44267998933792113,
+          "mean": 0.44892998933792116,
+          "finite": true
+        }
+      ],
+      "chosen_step": 0.005,
+      "on_boundary": false,
+      "extension_runs": 0,
+      "unresolved": false,
+      "matches_fixed_main_step": true
+    },
+    {
+      "server": "H_head_rn",
+      "agg": "cwmed",
+      "grid": [
+        0.0025,
+        0.005,
+        0.01
+      ],
+      "scores": [
+        {
+          "step": 0.0025,
+          "seed_7001": 0.4198799908161163,
+          "seed_7002": 0.4396799892187119,
+          "mean": 0.42977999001741407,
+          "finite": true
+        },
+        {
+          "step": 0.005,
+          "seed_7001": 0.4608199894428253,
+          "seed_7002": 0.47701998651027677,
+          "mean": 0.46891998797655104,
+          "finite": true
+        },
+        {
+          "step": 0.01,
+          "seed_7001": 0.44407999217510224,
+          "seed_7002": 0.4387799859046936,
+          "mean": 0.44142998903989794,
+          "finite": true
+        }
+      ],
+      "chosen_step": 0.005,
+      "on_boundary": false,
+      "extension_runs": 0,
+      "unresolved": false,
+      "matches_fixed_main_step": true
+    }
+  ],
+  "next_round_minimum_runs": []
+}

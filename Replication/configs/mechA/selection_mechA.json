@@ -1,0 +1,350 @@
+{
+  "cells": [
+    {
+      "server": "L",
+      "agg": "umean",
+      "tokens": [
+        "0.000625",
+        "0.00125",
+        "0.0025",
+        "0.005"
+      ],
+      "extensions": 0,
+      "unresolved": false,
+      "rows": [
+        {
+          "token": "0.000625",
+          "v7001": 0.5675599873065948,
+          "v7002": 0.5557199835777282,
+          "mean": 0.5616399854421615,
+          "unstable": false,
+          "reason": "",
+          "source": "out/mechA/tune"
+        },
+        {
+          "token": "0.00125",
+          "v7001": 0.5901999711990357,
+          "v7002": 0.5835799813270569,
+          "mean": 0.5868899762630463,
+          "unstable": false,
+          "reason": "",
+          "source": "out/mechA/tune"
+        },
+        {
+          "token": "0.0025",
+          "v7001": 0.5607399940490723,
+          "v7002": 0.5655999809503556,
+          "mean": 0.5631699874997139,
+          "unstable": false,
+          "reason": "",
+          "source": "out/mechA/tune"
+        },
+        {
+          "token": "0.005",
+          "v7001": 0.5291399866342544,
+          "v7002": 0.519799992442131,
+          "mean": 0.5244699895381928,
+          "unstable": false,
+          "reason": "",
+          "source": "out/mechA/tune"
+        }
+      ],
+      "chosen": "0.00125"
+    },
+    {
+      "server": "L",
+      "agg": "cwmed",
+      "tokens": [
+        "0.000625",
+        "0.00125",
+        "0.0025",
+        "0.005"
+      ],
+      "extensions": 0,
+      "unresolved": false,
+      "rows": [
+        {
+          "token": "0.000625",
+          "v7001": 0.5250799834728241,
+          "v7002": 0.5023799926042557,
+          "mean": 0.51372998803854,
+          "unstable": false,
+          "reason": "",
+          "source": "out/mechA/tune"
+        },
+        {
+          "token": "0.00125",
+          "v7001": 0.5516199886798858,
+          "v7002": 0.5443599879741668,
+          "mean": 0.5479899883270263,
+          "unstable": false,
+          "reason": "",
+          "source": "out/mechA/tune"
+        },
+        {
+          "token": "0.0025",
+          "v7001": 0.5563199818134308,
+          "v7002": 0.5527599871158599,
+          "mean": 0.5545399844646454,
+          "unstable": false,
+          "reason": "",
+          "source": "out/mechA/tune"
+        },
+        {
+          "token": "0.005",
+          "v7001": 0.5136999875307083,
+          "v7002": 0.5136599898338318,
+          "mean": 0.51367998868227,
+          "unstable": false,
+          "reason": "",
+          "source": "out/mechA/tune"
+        }
+      ],
+      "chosen": "0.0025"
+    },
+    {
+      "server": "G",
+      "agg": "umean",
+      "tokens": [
+        "0.000625",
+        "0.00125",
+        "0.0025",
+        "0.005"
+      ],
+      "extensions": 0,
+      "unresolved": false,
+      "rows": [
+        {
+          "token": "0.000625",
+          "v7001": 0.5753199934959412,
+          "v7002": 0.5657999813556671,
+          "mean": 0.5705599874258042,
+          "unstable": false,
+          "reason": "",
+          "source": "out/mechA/tune"
+        },
+        {
+          "token": "0.00125",
+          "v7001": 0.5929999828338623,
+          "v7002": 0.5910199820995331,
+          "mean": 0.5920099824666978,
+          "unstable": false,
+          "reason": "",
+          "source": "out/mechA/tune"
+        },
+        {
+          "token": "0.0025",
+          "v7001": 0.5459399908781052,
+          "v7002": 0.5577999889850617,
+          "mean": 0.5518699899315834,
+          "unstable": false,
+          "reason": "",
+          "source": "out/mechA/tune"
+        },
+        {
+          "token": "0.005",
+          "v7001": 0.4420799851417542,
+          "v7002": 0.4253599911928177,
+          "mean": 0.43371998816728596,
+          "unstable": false,
+          "reason": "",
+          "source": "out/mechA/tune"
+        }
+      ],
+      "chosen": "0.00125"
+    },
+    {
+      "server": "G",
+      "agg": "cwmed",
+      "tokens": [
+        "0.000625",
+        "0.00125",
+        "0.0025",
+        "0.005"
+      ],
+      "extensions": 0,
+      "unresolved": false,
+      "rows": [
+        {
+          "token": "0.000625",
+          "v7001": 0.5202399879693985,
+          "v7002": 0.49947998821735384,
+          "mean": 0.5098599880933762,
+          "unstable": false,
+          "reason": "",
+          "source": "out/mechA/tune"
+        },
+        {
+          "token": "0.00125",
+          "v7001": 0.5287599951028824,
+          "v7002": 0.5324199825525284,
+          "mean": 0.5305899888277055,
+          "unstable": false,
+          "reason": "",
+          "source": "out/mechA/tune"
+        },
+        {
+          "token": "0.0025",
+          "v7001": 0.4783599883317947,
+          "v7002": 0.49735998213291166,
+          "mean": 0.4878599852323532,
+          "unstable": false,
+          "reason": "",
+          "source": "out/mechA/tune"
+        },
+        {
+          "token": "0.005",
+          "v7001": 0.1984799973666668,
+          "v7002": 0.29431999325752256,
+          "mean": 0.24639999531209467,
+          "unstable": false,
+          "reason": "",
+          "source": "out/mechA/tune"
+        }
+      ],
+      "chosen": "0.00125"
+    },
+    {
+      "server": "S1",
+      "agg": "umean",
+      "tokens": [
+        "0.025",
+        "0.05",
+        "0.1",
+        "0.2",
+        "0.4",
+        "0.8"
+      ],
+      "extensions": 1,
+      "unresolved": false,
+      "rows": [
+        {
+          "token": "0.025",
+          "v7001": 0.5289999902248382,
+          "v7002": 0.5066799879074096,
+          "mean": 0.5178399890661239,
+          "unstable": false,
+          "reason": "",
+          "source": "out/gate/g2"
+        },
+        {
+          "token": "0.05",
+          "v7001": 0.5668399870395661,
+          "v7002": 0.5617999851703643,
+          "mean": 0.5643199861049653,
+          "unstable": false,
+          "reason": "",
+          "source": "out/gate/g2"
+        },
+        {
+          "token": "0.1",
+          "v7001": 0.594919991493225,
+          "v7002": 0.6113999783992767,
+          "mean": 0.6031599849462509,
+          "unstable": false,
+          "reason": "",
+          "source": "out/gate/g2"
+        },
+        {
+          "token": "0.2",
+          "v7001": 0.6284399926662445,
+          "v7002": 0.627979987859726,
+          "mean": 0.6282099902629852,
+          "unstable": false,
+          "reason": "",
+          "source": "out/gate/g2"
+        },
+        {
+          "token": "0.4",
+          "v7001": 0.638759994506836,
+          "v7002": 0.62251997590065,
+          "mean": 0.630639985203743,
+          "unstable": false,
+          "reason": "",
+          "source": "out/gate/g2"
+        },
+        {
+          "token": "0.8",
+          "v7001": 0.605079984664917,
+          "v7002": 0.6054999947547912,
+          "mean": 0.605289989709854,
+          "unstable": false,
+          "reason": "",
+          "source": "out/mechA/tune"
+        }
+      ],
+      "chosen": "0.4"
+    },
+    {
+      "server": "S1",
+      "agg": "cwmed",
+      "tokens": [
+        "0.025",
+        "0.05",
+        "0.1",
+        "0.2",
+        "0.4",
+        "0.8"
+      ],
+      "extensions": 1,
+      "unresolved": false,
+      "rows": [
+        {
+          "token": "0.025",
+          "v7001": 0.47945999205112455,
+          "v7002": 0.4563199907541275,
+          "mean": 0.467889991402626,
+          "unstable": false,
+          "reason": "",
+          "source": "out/gate/g2"
+        },
+        {
+          "token": "0.05",
+          "v7001": 0.5092799842357636,
+          "v7002": 0.49631998538970945,
+          "mean": 0.5027999848127365,
+          "unstable": false,
+          "reason": "",
+          "source": "out/gate/g2"
+        },
+        {
+          "token": "0.1",
+          "v7001": 0.5272799789905548,
+          "v7002": 0.5435399889945984,
+          "mean": 0.5354099839925766,
+          "unstable": false,
+          "reason": "",
+          "source": "out/gate/g2"
+        },
+        {
+          "token": "0.2",
+          "v7001": 0.5708599865436554,
+          "v7002": 0.5722399890422821,
+          "mean": 0.5715499877929688,
+          "unstable": false,
+          "reason": "",
+          "source": "out/gate/g2"
+        },
+        {
+          "token": "0.4",
+          "v7001": 0.5708399951457978,
+          "v7002": 0.5785399854183197,
+          "mean": 0.5746899902820588,
+          "unstable": false,
+          "reason": "",
+          "source": "out/gate/g2"
+        },
+        {
+          "token": "0.8",
+          "v7001": 0.4999199897050858,
+          "v7002": 0.5327199846506119,
+          "mean": 0.5163199871778488,
+          "unstable": false,
+          "reason": "",
+          "source": "out/mechA/tune"
+        }
+      ],
+      "chosen": "0.4"
+    }
+  ]
+}

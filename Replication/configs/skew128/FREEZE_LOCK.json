@@ -1,0 +1,21 @@
+{
+  "written_at": "2026-12-21T19:39:08+08:00",
+  "seeds": [
+    23101,
+    23102,
+    23103,
+    23104,
+    23105,
+    23106,
+    23107,
+    23108
+  ],
+  "seed_reason": "23101-23108",
+  "old_outputs_readonly": true,
+  "new_code": ".",
+  "new_out": ".",
+  "spec_original": ".",
+  "spec_original_left_in_temp": true,
+  "code_manifest": "bba4f2fcfe3ab3d66fec86232d63b8c765cdff846964c76487e12077fee808f8",
+  "primary": "Q"
+}

@@ -1,0 +1,125 @@
+{
+  "written_at": "2026-12-02T18:17:10+08:00",
+  "steps": [
+    {
+      "server": "S0",
+      "agg": "umean",
+      "step_token": "1",
+      "step": 1.0,
+      "extended": false,
+      "unresolved": false,
+      "unstable": false,
+      "source": "out/preview/protocol_constants_pv.json"
+    },
+    {
+      "server": "S0",
+      "agg": "cwmed",
+      "step_token": "1",
+      "step": 1.0,
+      "extended": false,
+      "unresolved": false,
+      "unstable": false,
+      "source": "out/preview/protocol_constants_pv.json"
+    },
+    {
+      "server": "C",
+      "agg": "umean",
+      "step_token": "0.00125",
+      "step": 0.00125,
+      "extended": false,
+      "unresolved": false,
+      "unstable": false,
+      "source": "out/gate/protocol_constants_gate.json 的 S2"
+    },
+    {
+      "server": "C",
+      "agg": "cwmed",
+      "step_token": "0.0025",
+      "step": 0.0025,
+      "extended": false,
+      "unresolved": false,
+      "unstable": false,
+      "source": "out/gate/protocol_constants_gate.json 的 S2"
+    },
+    {
+      "server": "S3",
+      "agg": "umean",
+      "step_token": "0.005",
+      "step": 0.005,
+      "extended": false,
+      "unresolved": false,
+      "unstable": false,
+      "source": "out/preview/protocol_constants_pv.json"
+    },
+    {
+      "server": "S3",
+      "agg": "cwmed",
+      "step_token": "0.005",
+      "step": 0.005,
+      "extended": false,
+      "unresolved": false,
+      "unstable": false,
+      "source": "out/preview/protocol_constants_pv.json"
+    },
+    {
+      "server": "L",
+      "agg": "umean",
+      "step_token": "0.00125",
+      "step": 0.00125,
+      "extended": false,
+      "unresolved": false,
+      "unstable": false,
+      "source": "out/mechA/selection_mechA.json"
+    },
+    {
+      "server": "L",
+      "agg": "cwmed",
+      "step_token": "0.0025",
+      "step": 0.0025,
+      "extended": false,
+      "unresolved": false,
+      "unstable": false,
+      "source": "out/mechA/selection_mechA.json"
+    },
+    {
+      "server": "G",
+      "agg": "umean",
+      "step_token": "0.00125",
+      "step": 0.00125,
+      "extended": false,
+      "unresolved": false,
+      "unstable": false,
+      "source": "out/mechA/selection_mechA.json"
+    },
+    {
+      "server": "G",
+      "agg": "cwmed",
+      "step_token": "0.00125",
+      "step": 0.00125,
+      "extended": false,
+      "unresolved": false,
+      "unstable": false,
+      "source": "out/mechA/selection_mechA.json"
+    },
+    {
+      "server": "S1",
+      "agg": "umean",
+      "step_token": "0.4",
+      "step": 0.4,
+      "extended": true,
+      "unresolved": false,
+      "unstable": false,
+      "source": "out/mechA/selection_mechA.json"
+    },
+    {
+      "server": "S1",
+      "agg": "cwmed",
+      "step_token": "0.4",
+      "step": 0.4,
+      "extended": true,
+      "unresolved": false,
+      "unstable": false,
+      "source": "out/mechA/selection_mechA.json"
+    }
+  ]
+}

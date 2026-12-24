@@ -1,0 +1,17 @@
+{
+  "python": "3.10.11",
+  "numpy": "1.26.4",
+  "pandas": "2.3.3",
+  "scipy": "1.15.3",
+  "matplotlib": "3.10.8",
+  "torch": "2.9.1+cu130",
+  "cuda": "13.0",
+  "cudnn": 91200,
+  "os": "Windows 10",
+  "cublas_workspace_config": ":4096:8",
+  "cudnn_deterministic": true,
+  "cudnn_benchmark": false,
+  "tf32": false,
+  "analysis_device": "CPU",
+  "training_device": "CUDA GPU"
+}

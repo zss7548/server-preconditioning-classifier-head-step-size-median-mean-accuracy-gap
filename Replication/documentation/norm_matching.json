@@ -1,0 +1,7 @@
+{
+  "H": "coordinate-wise denominator on the classifier head; other tensors keep the L denominator",
+  "R": "coordinate-wise denominator on non-head tensors; the head keeps the L denominator",
+  "N": "head tensor-norm control that keeps the L update direction",
+  "C": "coordinate-wise denominator on every coordinate",
+  "L": "tensor-wise RMS denominator"
+}

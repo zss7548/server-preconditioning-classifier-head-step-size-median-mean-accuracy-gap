@@ -1,0 +1,9 @@
+{
+  "written_at": "2026-12-05T09:33:37+08:00",
+  "texts": {
+    "PROTOCOL.md": "d5af7baf0e8e478c5fe803afb3e76c08bd4ffe1c6900bcc0f6cd5f34a46d1420",
+    "FIXED_CONFIGS.json": "f7d5e30963cf30abdf5a1d3f37af9af9afd74f31a7c3d27ceea43dc177379686",
+    "RUN_PLAN.json": "0adf81267977860111e7a93498e0fd0fc863b677d948af6f9d60ca2e5087d499",
+    "DATA_MANIFEST.json": "7a52d56bf5b9869ec3cfac41ad56ded9dd6c8b86415a1ffbd20c100fec71589f"
+  }
+}

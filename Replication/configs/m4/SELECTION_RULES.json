@@ -1,0 +1,9 @@
+{
+  "score": "mean of the two dev seeds on validation rounds 410:10:500, in percent",
+  "tie": "abs(diff) <= 1e-6 pp, then gamma closest to 1, then smaller gamma",
+  "boundary_locks": [
+    "0.50",
+    "1.40"
+  ],
+  "blocked_if": "gamma=1 is invalid or fewer than two valid gammas"
+}

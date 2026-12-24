@@ -1,0 +1,39 @@
+seed: 2026
+data:
+  dataset: cifar10
+  root: ./data
+  client_pool: [0, 48000]
+  eval_probe: [48000, 50000]
+  test_size: 10000
+  normalize_mean: [0.4914, 0.4822, 0.4465]
+  normalize_std:  [0.2470, 0.2435, 0.2616]
+split:
+  n_clients: 100
+  alpha: 0.1
+  min_samples_per_client: 10
+model:
+  conv: [3, 16, 32]
+  fc: [128, 10]
+local:
+  epochs: 1
+  batch_size: 32
+server:
+  algo: fedadam
+  clients_per_round: 10
+  beta1: 0.9
+  beta2: 0.999
+  tau: 0.01
+  eps: 0.001
+  bias_correction: true
+  rounds: 600
+eval:
+  probe_batch: 500
+  probe_every: 1
+  test_batch: 500
+  test_every: 5
+trace:
+  full_rounds: [1, 100]
+  sparse_step: 10
+fork:
+  at_round: 300
+  horizon: 100

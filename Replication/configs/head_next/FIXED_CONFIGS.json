@@ -1,0 +1,99 @@
+{
+  "written_at": "2026-12-04T15:21:38+08:00",
+  "cnn_main": {
+    "server": "N_head_tensornorm",
+    "local_lr": 0.01,
+    "steps": [
+      [
+        "umean",
+        0.00125
+      ],
+      [
+        "cwmed",
+        0.0025
+      ]
+    ],
+    "seeds": [
+      7501,
+      7502,
+      7503,
+      7504,
+      7505,
+      7506,
+      7507,
+      7508
+    ]
+  },
+  "rn_main": {
+    "server": "H_head_rn",
+    "local_lr": 0.2,
+    "steps": [
+      [
+        "umean",
+        0.005
+      ],
+      [
+        "cwmed",
+        0.005
+      ]
+    ],
+    "seeds": [
+      7401,
+      7402,
+      7403,
+      7404,
+      7405,
+      7406,
+      7407,
+      7408,
+      7409,
+      7410
+    ]
+  },
+  "tune_grids": [
+    {
+      "server": "N_head_tensornorm",
+      "model": "smallcnn",
+      "local_lr": 0.01,
+      "agg": "umean",
+      "grid": [
+        0.000625,
+        0.00125,
+        0.0025
+      ]
+    },
+    {
+      "server": "N_head_tensornorm",
+      "model": "smallcnn",
+      "local_lr": 0.01,
+      "agg": "cwmed",
+      "grid": [
+        0.00125,
+        0.0025,
+        0.005
+      ]
+    },
+    {
+      "server": "H_head_rn",
+      "model": "rn8gn",
+      "local_lr": 0.2,
+      "agg": "umean",
+      "grid": [
+        0.0025,
+        0.005,
+        0.01
+      ]
+    },
+    {
+      "server": "H_head_rn",
+      "model": "rn8gn",
+      "local_lr": 0.2,
+      "agg": "cwmed",
+      "grid": [
+        0.0025,
+        0.005,
+        0.01
+      ]
+    }
+  ]
+}

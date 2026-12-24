@@ -1,0 +1,35 @@
+{
+  "written_at": "2026-12-12T19:26:04+08:00",
+  "new_gammas": [
+    "0.0625",
+    "0.125",
+    "0.25",
+    "0.35"
+  ],
+  "old_gammas": [
+    "0.50",
+    "0.70",
+    "1.00",
+    "1.40"
+  ],
+  "eta": {
+    "umean": "0.00125",
+    "cwmed": "0.0025"
+  },
+  "local_lr": "0.01",
+  "rounds": 500,
+  "seeds": [
+    7001,
+    7002
+  ],
+  "methods": [
+    "L",
+    "H"
+  ],
+  "aggregators": [
+    "umean",
+    "cwmed"
+  ],
+  "width": 3,
+  "confirm": false
+}

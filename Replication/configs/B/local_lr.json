@@ -1,0 +1,7 @@
+{
+  "local_lr": 0.2,
+  "local_lr_token": "0.2",
+  "note": "这一步只用 umean 选本地学习率。",
+  "unresolved": true,
+  "extensions": 2
+}

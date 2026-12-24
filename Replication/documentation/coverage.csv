@@ -1,0 +1,29 @@
+paper_location,result,input_file,filter,recompute_script,expected_value,computed_value,difference,note
+Data Table S1,row_count,data/Data_Table_S1.csv,all,analysis/recompute.py,456.0,456.0,0.0,
+Data Table S2,row_count,data/Data_Table_S2.csv,all,analysis/recompute.py,32.0,32.0,0.0,
+Data Table S2,Q_match_S1,data/Data_Table_S1.csv; data/Data_Table_S2.csv,"allocation, test_410_500",analysis/recompute.py,0.0,7.105427357601002e-15,7.105427357601002e-15,maximum absolute per-seed difference
+Table 4 / Table B.4,Q_test_410_500,data/skew128/eval_points.csv,test_410_500,analysis/recompute.py,1.985437422990799,1.985437422990802,3.1086244689504383e-15,max seed diff 1.0658141036401503e-14
+Table 4 / Table B.4,Q_test_310_500,data/skew128/eval_points.csv,test_310_500,analysis/recompute.py,2.023562788963318,2.023562788963314,-3.9968028886505635e-15,max seed diff 1.4210854715202004e-14
+Table 4 / Table B.4,Q_test_460_500,data/skew128/eval_points.csv,test_460_500,analysis/recompute.py,1.7772501707077026,1.7772501707077035,8.881784197001252e-16,max seed diff 1.0658141036401503e-14
+Table 4 / Table B.4,Q_test_500_500,data/skew128/eval_points.csv,test_500_500,analysis/recompute.py,2.825625240802765,2.825625240802765,0.0,max seed diff 0.0
+Table 4,Q_mean_pp,data/skew128/eval_points.csv,test_410_500,analysis/recompute.py,1.985,1.985,0.0,
+Fig. 1c,mixed_high_window_reversal,data/skew128/eval_points.csv,test_410_500,analysis/recompute.py,8.0,8.0,0.0,
+Fig. 1c,mixed_high_round500_reversal,data/skew128/eval_points.csv,round 500,analysis/recompute.py,5.0,5.0,0.0,
+Fig. 1a,SmallCNN_I_S3_S0,data/mechA/per_seed_effects.csv,7301-7316,analysis/recompute.py,4.727,4.727,0.0,
+Fig. 1a,ResNet_I_S3_S0,data/B/per_seed_effects.csv,7401-7410,analysis/recompute.py,3.038,3.038,0.0,
+Table B.2,Gate_I_410_500,data/gate/gate_g4_per_seed.csv,7201-7208,analysis/recompute.py,5.275,5.275,0.0,
+Fig. 3,forward_share,data/head_r/summary_by_seed.csv,7501-7508,analysis/recompute.py,0.931,0.931,0.0,
+Fig. 3,reverse_share,data/head_r/summary_by_seed.csv,7501-7508,analysis/recompute.py,0.95,0.95,0.0,
+Fig. 3,I_C_L,data/head_r/summary_by_seed.csv,7501-7508,analysis/recompute.py,2.303,2.303,0.0,
+Table 2,L_cwmed_gain,data/Data_Table_S1.csv,SmallCNN step_test eta=0.0025,analysis/recompute.py,3.451,3.451,0.0,
+Fig. 4b,E_1,data/Data_Table_S1.csv,SmallCNN split rates,analysis/recompute.py,1.76,1.76,0.0,
+Fig. 4b,E_1_64,data/Data_Table_S1.csv,SmallCNN split rates,analysis/recompute.py,-0.026,-0.026,0.0,
+Fig. 4b,K,data/Data_Table_S1.csv,SmallCNN split rates,analysis/recompute.py,1.79,1.79,0.0,
+Table 2,J_L_split,data/closeout/per_seed_effects.csv,smallcnn_split,analysis/recompute.py,3.271,3.271,0.0,
+Table B.3,E_star,data/m4/per_seed_effects.csv,9601-9608,analysis/recompute.py,1.096,1.096,0.0,
+Table 3,FEMNIST_rows,data/femnist/per_seed_accuracy.csv,8101-8108,analysis/recompute.py,64.0,64.0,0.0,
+Table B.2,Gate_I_910_1000,data/gate/gate_g4_per_seed.csv,7201-7208,analysis/recompute.py,3.575,3.575,0.0,
+Table A.1,Holm_P1_T,data/closeout/per_seed_effects.csv,Holm-3,analysis/recompute.py,0.0020985685142842,0.00209856851428425,4.9873299934333204e-17,
+Table A.1,Holm_P2_G_L_cwmed,data/closeout/per_seed_effects.csv,Holm-3,analysis/recompute.py,0.0002241646033538,0.00022416460335389807,9.806608650131388e-17,
+Table A.1,Holm_P3_K,data/closeout/per_seed_effects.csv,Holm-3,analysis/recompute.py,0.1024518622278473,0.10245186222784734,4.163336342344337e-17,
+Data Table S1,volatility_max_abs,data/skew128/eval_points.csv,"allocation last ten evals, ddof=1",analysis/recompute.py,0.0,6.161737786669619e-15,6.161737786669619e-15,

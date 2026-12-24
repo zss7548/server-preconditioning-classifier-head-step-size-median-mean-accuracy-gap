@@ -1,0 +1,40 @@
+{
+  "written_at": "2026-12-21T19:39:08+08:00",
+  "python": ".",
+  "seeds": [
+    23101,
+    23102,
+    23103,
+    23104,
+    23105,
+    23106,
+    23107,
+    23108
+  ],
+  "jobs": 128,
+  "rounds": 500,
+  "primary_window": [
+    410,
+    420,
+    430,
+    440,
+    450,
+    460,
+    470,
+    480,
+    490,
+    500
+  ],
+  "primary_quantity": "Q",
+  "practical_reference_pp": 0.5,
+  "alpha": 0.05,
+  "test": "two-sided one-sample t on 8 seed-level Q, df=7",
+  "gamma": {
+    "L1": "1.00",
+    "Lt": "0.015625"
+  },
+  "eta": [
+    "0.00125",
+    "0.0025"
+  ]
+}

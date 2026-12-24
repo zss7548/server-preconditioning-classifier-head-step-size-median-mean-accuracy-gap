@@ -1,0 +1,125 @@
+{
+  "written_at": "2026-12-04T10:06:18+08:00",
+  "steps": [
+    {
+      "server": "S0",
+      "agg": "umean",
+      "step_token": "1",
+      "step": 1.0,
+      "extended": false,
+      "unresolved": false,
+      "unstable": false,
+      "source": "out/mechA/protocol_constants_mechA.json"
+    },
+    {
+      "server": "S0",
+      "agg": "cwmed",
+      "step_token": "1",
+      "step": 1.0,
+      "extended": false,
+      "unresolved": false,
+      "unstable": false,
+      "source": "out/mechA/protocol_constants_mechA.json"
+    },
+    {
+      "server": "C",
+      "agg": "umean",
+      "step_token": "0.00125",
+      "step": 0.00125,
+      "extended": false,
+      "unresolved": false,
+      "unstable": false,
+      "source": "out/mechA/protocol_constants_mechA.json"
+    },
+    {
+      "server": "C",
+      "agg": "cwmed",
+      "step_token": "0.0025",
+      "step": 0.0025,
+      "extended": false,
+      "unresolved": false,
+      "unstable": false,
+      "source": "out/mechA/protocol_constants_mechA.json"
+    },
+    {
+      "server": "L",
+      "agg": "umean",
+      "step_token": "0.00125",
+      "step": 0.00125,
+      "extended": false,
+      "unresolved": false,
+      "unstable": false,
+      "source": "out/mechA/protocol_constants_mechA.json"
+    },
+    {
+      "server": "L",
+      "agg": "cwmed",
+      "step_token": "0.0025",
+      "step": 0.0025,
+      "extended": false,
+      "unresolved": false,
+      "unstable": false,
+      "source": "out/mechA/protocol_constants_mechA.json"
+    },
+    {
+      "server": "H_fc2",
+      "agg": "umean",
+      "step_token": "0.00125",
+      "step": 0.00125,
+      "extended": false,
+      "unresolved": false,
+      "unstable": false,
+      "source": "out/cls/selection_cls.json"
+    },
+    {
+      "server": "H_fc2",
+      "agg": "cwmed",
+      "step_token": "0.0025",
+      "step": 0.0025,
+      "extended": false,
+      "unresolved": false,
+      "unstable": false,
+      "source": "out/cls/selection_cls.json"
+    },
+    {
+      "server": "H_fc1",
+      "agg": "umean",
+      "step_token": "0.00125",
+      "step": 0.00125,
+      "extended": false,
+      "unresolved": false,
+      "unstable": false,
+      "source": "out/cls/selection_cls.json"
+    },
+    {
+      "server": "H_fc1",
+      "agg": "cwmed",
+      "step_token": "0.0025",
+      "step": 0.0025,
+      "extended": false,
+      "unresolved": false,
+      "unstable": false,
+      "source": "out/cls/selection_cls.json"
+    },
+    {
+      "server": "H_conv",
+      "agg": "umean",
+      "step_token": "0.00125",
+      "step": 0.00125,
+      "extended": false,
+      "unresolved": false,
+      "unstable": false,
+      "source": "out/cls/selection_cls.json"
+    },
+    {
+      "server": "H_conv",
+      "agg": "cwmed",
+      "step_token": "0.0025",
+      "step": 0.0025,
+      "extended": false,
+      "unresolved": false,
+      "unstable": false,
+      "source": "out/cls/selection_cls.json"
+    }
+  ]
+}

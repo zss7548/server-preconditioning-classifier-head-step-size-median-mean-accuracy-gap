@@ -1,0 +1,53 @@
+{
+  "written_at": "2026-12-05T18:14:27+08:00",
+  "confirm": true,
+  "local_lr": 0.1,
+  "eta": 0.003,
+  "seeds": [
+    8101,
+    8102,
+    8103,
+    8104,
+    8105,
+    8106,
+    8107,
+    8108
+  ],
+  "servers": [
+    "L",
+    "C",
+    "H",
+    "R"
+  ],
+  "aggs": [
+    "umean",
+    "cwmed"
+  ],
+  "rounds": 500,
+  "window": [
+    410,
+    420,
+    430,
+    440,
+    450,
+    460,
+    470,
+    480,
+    490,
+    500
+  ],
+  "family": [
+    "T1",
+    "T2",
+    "T3"
+  ],
+  "code_files": {
+    "fm_run.py": "78024efcbd6fb17481798a128cb35ba03b519d6414d2c7ebc7693d987e7e63ae",
+    "loop.py": "c933f0a9218f99ead11de15e1aab78a0192d28763b0cbdf71e61764df83db822",
+    "data_fm.py": "623203b767d39227768d4a05976bffd38ae417dfd75bd1da95b336103be34c63",
+    "model.py": "a8d53f1d00d16334bdf88c63b85774a4732145932214e07e6356da2f50740618",
+    "server_step.py": "56a0192973167e04c6b126210641d2c39646414e51c2e4d4647bdbe9e0176ae2",
+    "agg.py": "d5a0274f9441c8ae13a286dd58b21cef44745899db58127a70a5a68e04ea6ac4",
+    "derive.py": "8a8ab49185735439de73c99e6ecd0e9b19e3b194ff54994125666b079375d6d0"
+  }
+}

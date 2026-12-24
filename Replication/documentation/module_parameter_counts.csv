@@ -1,0 +1,17 @@
+model,tensor,count,group
+SmallCNN,conv1.weight,432,backbone
+SmallCNN,conv1.bias,16,backbone
+SmallCNN,gn1.weight,16,backbone
+SmallCNN,gn1.bias,16,backbone
+SmallCNN,conv2.weight,4608,backbone
+SmallCNN,conv2.bias,32,backbone
+SmallCNN,gn2.weight,32,backbone
+SmallCNN,gn2.bias,32,backbone
+SmallCNN,fc1.weight,262144,backbone
+SmallCNN,fc1.bias,128,backbone
+SmallCNN,fc2.weight,1280,head
+SmallCNN,fc2.bias,10,head
+ResNet-8-GN,fc.weight,640,head
+ResNet-8-GN,fc.bias,10,head
+TinyCNN,fc2.weight,31744,head
+TinyCNN,fc2.bias,62,head

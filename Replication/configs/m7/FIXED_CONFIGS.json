@@ -1,0 +1,82 @@
+{
+  "methods": {
+    "L1": {
+      "server": "L",
+      "gamma": "1.00",
+      "freeze": "normal",
+      "rho": "1"
+    },
+    "Lt": {
+      "server": "L",
+      "gamma": "0.015625",
+      "freeze": "normal",
+      "rho": "1"
+    },
+    "H1": {
+      "server": "H",
+      "gamma": "1.00",
+      "freeze": "normal",
+      "rho": "1"
+    },
+    "Ht": {
+      "server": "H",
+      "gamma": "0.015625",
+      "freeze": "normal",
+      "rho": "1"
+    },
+    "SF": {
+      "server": "L",
+      "gamma": "0",
+      "freeze": "sf",
+      "rho": "1"
+    },
+    "FF": {
+      "server": "L",
+      "gamma": "0",
+      "freeze": "ff",
+      "rho": "0"
+    },
+    "R25": {
+      "server": "L",
+      "gamma": "0",
+      "freeze": "sf",
+      "rho": "0.25"
+    },
+    "R50": {
+      "server": "L",
+      "gamma": "0",
+      "freeze": "sf",
+      "rho": "0.50"
+    },
+    "R200": {
+      "server": "L",
+      "gamma": "0",
+      "freeze": "sf",
+      "rho": "2.00"
+    }
+  },
+  "historical": {
+    "umean": "0.00125",
+    "cwmed": "0.0025"
+  },
+  "swapped": {
+    "umean": "0.0025",
+    "cwmed": "0.00125"
+  },
+  "rn": {
+    "umean": "0.005",
+    "cwmed": "0.005"
+  },
+  "primary": [
+    410,
+    420,
+    430,
+    440,
+    450,
+    460,
+    470,
+    480,
+    490,
+    500
+  ]
+}

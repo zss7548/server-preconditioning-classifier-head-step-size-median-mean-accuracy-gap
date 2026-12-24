@@ -1,0 +1,227 @@
+effect,label,branch,seed,diff_pp
+cnn_head_extra,头部额外收益 D(H)-D(L),cnn,7501,1.9749987125396657
+cnn_head_extra,头部额外收益 D(H)-D(L),cnn,7502,2.209000587463379
+cnn_head_extra,头部额外收益 D(H)-D(L),cnn,7503,2.007998824119575
+cnn_head_extra,头部额外收益 D(H)-D(L),cnn,7504,2.5830018520355154
+cnn_head_extra,头部额外收益 D(H)-D(L),cnn,7505,1.9600003957748484
+cnn_head_extra,头部额外收益 D(H)-D(L),cnn,7506,3.0750003457069326
+cnn_head_extra,头部额外收益 D(H)-D(L),cnn,7507,1.375000476837144
+cnn_head_extra,头部额外收益 D(H)-D(L),cnn,7508,1.9669994711875844
+cnn_norm_gain,范数匹配收益 D(N)-D(L),cnn,7501,0.5489987134933401
+cnn_norm_gain,范数匹配收益 D(N)-D(L),cnn,7502,0.7190009951591634
+cnn_norm_gain,范数匹配收益 D(N)-D(L),cnn,7503,0.5249994993209768
+cnn_norm_gain,范数匹配收益 D(N)-D(L),cnn,7504,1.0810017585754252
+cnn_norm_gain,范数匹配收益 D(N)-D(L),cnn,7505,0.5750006437301636
+cnn_norm_gain,范数匹配收益 D(N)-D(L),cnn,7506,0.9549993276596069
+cnn_norm_gain,范数匹配收益 D(N)-D(L),cnn,7507,0.4610002040862966
+cnn_norm_gain,范数匹配收益 D(N)-D(L),cnn,7508,0.671999752521522
+cnn_direction_remainder,方向相关剩余差异 D(H)-D(N),cnn,7501,1.4259999990463257
+cnn_direction_remainder,方向相关剩余差异 D(H)-D(N),cnn,7502,1.4899995923042155
+cnn_direction_remainder,方向相关剩余差异 D(H)-D(N),cnn,7503,1.4829993247985982
+cnn_direction_remainder,方向相关剩余差异 D(H)-D(N),cnn,7504,1.5020000934600901
+cnn_direction_remainder,方向相关剩余差异 D(H)-D(N),cnn,7505,1.3849997520446848
+cnn_direction_remainder,方向相关剩余差异 D(H)-D(N),cnn,7506,2.1200010180473257
+cnn_direction_remainder,方向相关剩余差异 D(H)-D(N),cnn,7507,0.9140002727508474
+cnn_direction_remainder,方向相关剩余差异 D(H)-D(N),cnn,7508,1.2949997186660624
+cnn_gap_hc,H 与 C 的差距 D(C)-D(H),cnn,7501,0.0719994306564331
+cnn_gap_hc,H 与 C 的差距 D(C)-D(H),cnn,7502,0.0009995698928833008
+cnn_gap_hc,H 与 C 的差距 D(C)-D(H),cnn,7503,0.22599995136259565
+cnn_gap_hc,H 与 C 的差距 D(C)-D(H),cnn,7504,0.09399980306626077
+cnn_gap_hc,H 与 C 的差距 D(C)-D(H),cnn,7505,0.40199995040893555
+cnn_gap_hc,H 与 C 的差距 D(C)-D(H),cnn,7506,0.03299951553345437
+cnn_gap_hc,H 与 C 的差距 D(C)-D(H),cnn,7507,0.26499927043915505
+cnn_gap_hc,H 与 C 的差距 D(C)-D(H),cnn,7508,0.17600059509278054
+cnn_full_coord,全坐标额外收益 D(C)-D(L),cnn,7501,2.046998143196099
+cnn_full_coord,全坐标额外收益 D(C)-D(L),cnn,7502,2.210000157356262
+cnn_full_coord,全坐标额外收益 D(C)-D(L),cnn,7503,2.2339987754821706
+cnn_full_coord,全坐标额外收益 D(C)-D(L),cnn,7504,2.677001655101776
+cnn_full_coord,全坐标额外收益 D(C)-D(L),cnn,7505,2.362000346183784
+cnn_full_coord,全坐标额外收益 D(C)-D(L),cnn,7506,3.107999861240387
+cnn_full_coord,全坐标额外收益 D(C)-D(L),cnn,7507,1.639999747276299
+cnn_full_coord,全坐标额外收益 D(C)-D(L),cnn,7508,2.143000066280365
+rn_head_localization,头部定位收益 D(Hrn)-D(L),rn,7401,2.541000247001648
+rn_head_localization,头部定位收益 D(Hrn)-D(L),rn,7402,2.117999494075775
+rn_head_localization,头部定位收益 D(Hrn)-D(L),rn,7403,0.17399847507476807
+rn_head_localization,头部定位收益 D(Hrn)-D(L),rn,7404,0.35499900579453225
+rn_head_localization,头部定位收益 D(Hrn)-D(L),rn,7405,-0.3759995102882314
+rn_head_localization,头部定位收益 D(Hrn)-D(L),rn,7406,-0.13799965381622314
+rn_head_localization,头部定位收益 D(Hrn)-D(L),rn,7407,-0.10699987411499023
+rn_head_localization,头部定位收益 D(Hrn)-D(L),rn,7408,1.0860008001327515
+rn_head_localization,头部定位收益 D(Hrn)-D(L),rn,7409,0.46299904584884644
+rn_head_localization,头部定位收益 D(Hrn)-D(L),rn,7410,0.6830006837844778
+rn_full_coord,全坐标额外收益 D(C)-D(L),rn,7401,1.5580001473426819
+rn_full_coord,全坐标额外收益 D(C)-D(L),rn,7402,1.1099991202354573
+rn_full_coord,全坐标额外收益 D(C)-D(L),rn,7403,1.1949998140335083
+rn_full_coord,全坐标额外收益 D(C)-D(L),rn,7404,0.22100120782852883
+rn_full_coord,全坐标额外收益 D(C)-D(L),rn,7405,-1.9909995794296336
+rn_full_coord,全坐标额外收益 D(C)-D(L),rn,7406,1.2220007181167531
+rn_full_coord,全坐标额外收益 D(C)-D(L),rn,7407,2.3599988222122192
+rn_full_coord,全坐标额外收益 D(C)-D(L),rn,7408,1.1850014328956604
+rn_full_coord,全坐标额外收益 D(C)-D(L),rn,7409,1.6129997372627258
+rn_full_coord,全坐标额外收益 D(C)-D(L),rn,7410,1.5580007433891296
+rn_unrecovered,未恢复差距 D(C)-D(Hrn),rn,7401,-0.9830000996589661
+rn_unrecovered,未恢复差距 D(C)-D(Hrn),rn,7402,-1.0080003738403178
+rn_unrecovered,未恢复差距 D(C)-D(Hrn),rn,7403,1.0210013389587402
+rn_unrecovered,未恢复差距 D(C)-D(Hrn),rn,7404,-0.13399779796600342
+rn_unrecovered,未恢复差距 D(C)-D(Hrn),rn,7405,-1.6150000691414022
+rn_unrecovered,未恢复差距 D(C)-D(Hrn),rn,7406,1.3600003719329763
+rn_unrecovered,未恢复差距 D(C)-D(Hrn),rn,7407,2.4669986963272095
+rn_unrecovered,未恢复差距 D(C)-D(Hrn),rn,7408,0.09900063276290894
+rn_unrecovered,未恢复差距 D(C)-D(Hrn),rn,7409,1.1500006914138794
+rn_unrecovered,未恢复差距 D(C)-D(Hrn),rn,7410,0.8750000596046519
+cnn_L_minus_C_umean,L - C (umean),cnn,7501,-0.3190004825592112
+cnn_L_minus_C_umean,L - C (umean),cnn,7502,-0.49399971961973677
+cnn_L_minus_C_umean,L - C (umean),cnn,7503,-0.22600114345551248
+cnn_L_minus_C_umean,L - C (umean),cnn,7504,-0.46499907970428467
+cnn_L_minus_C_umean,L - C (umean),cnn,7505,0.10400056838989968
+cnn_L_minus_C_umean,L - C (umean),cnn,7506,-0.33399999141693115
+cnn_L_minus_C_umean,L - C (umean),cnn,7507,-0.03500103950501199
+cnn_L_minus_C_umean,L - C (umean),cnn,7508,-0.2849996089935303
+cnn_L_minus_H_fc2_umean,L - H_fc2 (umean),cnn,7501,-0.07499992847443337
+cnn_L_minus_H_fc2_umean,L - H_fc2 (umean),cnn,7502,-0.18299996852874045
+cnn_L_minus_H_fc2_umean,L - H_fc2 (umean),cnn,7503,-0.08400142192839866
+cnn_L_minus_H_fc2_umean,L - H_fc2 (umean),cnn,7504,-0.11199951171875
+cnn_L_minus_H_fc2_umean,L - H_fc2 (umean),cnn,7505,-0.09499967098236084
+cnn_L_minus_H_fc2_umean,L - H_fc2 (umean),cnn,7506,-0.1359999179840088
+cnn_L_minus_H_fc2_umean,L - H_fc2 (umean),cnn,7507,-0.05999982357025857
+cnn_L_minus_H_fc2_umean,L - H_fc2 (umean),cnn,7508,-0.048000216484069824
+cnn_L_minus_N_head_tensornorm_umean,L - N_head_tensornorm (umean),cnn,7501,0.010999441146850586
+cnn_L_minus_N_head_tensornorm_umean,L - N_head_tensornorm (umean),cnn,7502,-0.006999969482407664
+cnn_L_minus_N_head_tensornorm_umean,L - N_head_tensornorm (umean),cnn,7503,0.043998956680290746
+cnn_L_minus_N_head_tensornorm_umean,L - N_head_tensornorm (umean),cnn,7504,-0.05299866199494119
+cnn_L_minus_N_head_tensornorm_umean,L - N_head_tensornorm (umean),cnn,7505,0.06600022315979004
+cnn_L_minus_N_head_tensornorm_umean,L - N_head_tensornorm (umean),cnn,7506,-0.03600001335144043
+cnn_L_minus_N_head_tensornorm_umean,L - N_head_tensornorm (umean),cnn,7507,0.07099926471709495
+cnn_L_minus_N_head_tensornorm_umean,L - N_head_tensornorm (umean),cnn,7508,-0.015000700950615453
+cnn_C_minus_H_fc2_umean,C - H_fc2 (umean),cnn,7501,0.24400055408477783
+cnn_C_minus_H_fc2_umean,C - H_fc2 (umean),cnn,7502,0.3109997510909963
+cnn_C_minus_H_fc2_umean,C - H_fc2 (umean),cnn,7503,0.14199972152711382
+cnn_C_minus_H_fc2_umean,C - H_fc2 (umean),cnn,7504,0.35299956798553467
+cnn_C_minus_H_fc2_umean,C - H_fc2 (umean),cnn,7505,-0.19900023937226052
+cnn_C_minus_H_fc2_umean,C - H_fc2 (umean),cnn,7506,0.19800007343292236
+cnn_C_minus_H_fc2_umean,C - H_fc2 (umean),cnn,7507,-0.024998784065246582
+cnn_C_minus_H_fc2_umean,C - H_fc2 (umean),cnn,7508,0.23699939250946045
+cnn_C_minus_N_head_tensornorm_umean,C - N_head_tensornorm (umean),cnn,7501,0.3299999237060618
+cnn_C_minus_N_head_tensornorm_umean,C - N_head_tensornorm (umean),cnn,7502,0.4869997501373291
+cnn_C_minus_N_head_tensornorm_umean,C - N_head_tensornorm (umean),cnn,7503,0.2700001001358032
+cnn_C_minus_N_head_tensornorm_umean,C - N_head_tensornorm (umean),cnn,7504,0.4120004177093435
+cnn_C_minus_N_head_tensornorm_umean,C - N_head_tensornorm (umean),cnn,7505,-0.038000345230109644
+cnn_C_minus_N_head_tensornorm_umean,C - N_head_tensornorm (umean),cnn,7506,0.2979999780654907
+cnn_C_minus_N_head_tensornorm_umean,C - N_head_tensornorm (umean),cnn,7507,0.10600030422210693
+cnn_C_minus_N_head_tensornorm_umean,C - N_head_tensornorm (umean),cnn,7508,0.2699989080429148
+cnn_H_fc2_minus_N_head_tensornorm_umean,H_fc2 - N_head_tensornorm (umean),cnn,7501,0.08599936962128396
+cnn_H_fc2_minus_N_head_tensornorm_umean,H_fc2 - N_head_tensornorm (umean),cnn,7502,0.1759999990463328
+cnn_H_fc2_minus_N_head_tensornorm_umean,H_fc2 - N_head_tensornorm (umean),cnn,7503,0.1280003786086894
+cnn_H_fc2_minus_N_head_tensornorm_umean,H_fc2 - N_head_tensornorm (umean),cnn,7504,0.05900084972380881
+cnn_H_fc2_minus_N_head_tensornorm_umean,H_fc2 - N_head_tensornorm (umean),cnn,7505,0.16099989414215088
+cnn_H_fc2_minus_N_head_tensornorm_umean,H_fc2 - N_head_tensornorm (umean),cnn,7506,0.09999990463256836
+cnn_H_fc2_minus_N_head_tensornorm_umean,H_fc2 - N_head_tensornorm (umean),cnn,7507,0.13099908828735352
+cnn_H_fc2_minus_N_head_tensornorm_umean,H_fc2 - N_head_tensornorm (umean),cnn,7508,0.03299951553345437
+cnn_L_minus_C_cwmed,L - C (cwmed),cnn,7501,-2.36599862575531
+cnn_L_minus_C_cwmed,L - C (cwmed),cnn,7502,-2.703999876975999
+cnn_L_minus_C_cwmed,L - C (cwmed),cnn,7503,-2.459999918937683
+cnn_L_minus_C_cwmed,L - C (cwmed),cnn,7504,-3.142000734806061
+cnn_L_minus_C_cwmed,L - C (cwmed),cnn,7505,-2.2579997777938843
+cnn_L_minus_C_cwmed,L - C (cwmed),cnn,7506,-3.441999852657318
+cnn_L_minus_C_cwmed,L - C (cwmed),cnn,7507,-1.675000786781311
+cnn_L_minus_C_cwmed,L - C (cwmed),cnn,7508,-2.4279996752738953
+cnn_L_minus_H_fc2_cwmed,L - H_fc2 (cwmed),cnn,7501,-2.049998641014099
+cnn_L_minus_H_fc2_cwmed,L - H_fc2 (cwmed),cnn,7502,-2.3920005559921194
+cnn_L_minus_H_fc2_cwmed,L - H_fc2 (cwmed),cnn,7503,-2.0920002460479736
+cnn_L_minus_H_fc2_cwmed,L - H_fc2 (cwmed),cnn,7504,-2.6950013637542654
+cnn_L_minus_H_fc2_cwmed,L - H_fc2 (cwmed),cnn,7505,-2.0550000667572093
+cnn_L_minus_H_fc2_cwmed,L - H_fc2 (cwmed),cnn,7506,-3.2110002636909414
+cnn_L_minus_H_fc2_cwmed,L - H_fc2 (cwmed),cnn,7507,-1.4350003004074026
+cnn_L_minus_H_fc2_cwmed,L - H_fc2 (cwmed),cnn,7508,-2.0149996876716543
+cnn_L_minus_N_head_tensornorm_cwmed,L - N_head_tensornorm (cwmed),cnn,7501,-0.5379992723464895
+cnn_L_minus_N_head_tensornorm_cwmed,L - N_head_tensornorm (cwmed),cnn,7502,-0.726000964641571
+cnn_L_minus_N_head_tensornorm_cwmed,L - N_head_tensornorm (cwmed),cnn,7503,-0.48100054264068604
+cnn_L_minus_N_head_tensornorm_cwmed,L - N_head_tensornorm (cwmed),cnn,7504,-1.1340004205703664
+cnn_L_minus_N_head_tensornorm_cwmed,L - N_head_tensornorm (cwmed),cnn,7505,-0.5090004205703735
+cnn_L_minus_N_head_tensornorm_cwmed,L - N_head_tensornorm (cwmed),cnn,7506,-0.9909993410110474
+cnn_L_minus_N_head_tensornorm_cwmed,L - N_head_tensornorm (cwmed),cnn,7507,-0.39000093936920166
+cnn_L_minus_N_head_tensornorm_cwmed,L - N_head_tensornorm (cwmed),cnn,7508,-0.6870004534721375
+cnn_C_minus_H_fc2_cwmed,C - H_fc2 (cwmed),cnn,7501,0.31599998474121094
+cnn_C_minus_H_fc2_cwmed,C - H_fc2 (cwmed),cnn,7502,0.3119993209838796
+cnn_C_minus_H_fc2_cwmed,C - H_fc2 (cwmed),cnn,7503,0.3679996728897095
+cnn_C_minus_H_fc2_cwmed,C - H_fc2 (cwmed),cnn,7504,0.44699937105179544
+cnn_C_minus_H_fc2_cwmed,C - H_fc2 (cwmed),cnn,7505,0.20299971103667502
+cnn_C_minus_H_fc2_cwmed,C - H_fc2 (cwmed),cnn,7506,0.23099958896637673
+cnn_C_minus_H_fc2_cwmed,C - H_fc2 (cwmed),cnn,7507,0.24000048637390847
+cnn_C_minus_H_fc2_cwmed,C - H_fc2 (cwmed),cnn,7508,0.412999987602241
+cnn_C_minus_N_head_tensornorm_cwmed,C - N_head_tensornorm (cwmed),cnn,7501,1.8279993534088206
+cnn_C_minus_N_head_tensornorm_cwmed,C - N_head_tensornorm (cwmed),cnn,7502,1.977998912334428
+cnn_C_minus_N_head_tensornorm_cwmed,C - N_head_tensornorm (cwmed),cnn,7503,1.978999376296997
+cnn_C_minus_N_head_tensornorm_cwmed,C - N_head_tensornorm (cwmed),cnn,7504,2.0080003142356944
+cnn_C_minus_N_head_tensornorm_cwmed,C - N_head_tensornorm (cwmed),cnn,7505,1.7489993572235107
+cnn_C_minus_N_head_tensornorm_cwmed,C - N_head_tensornorm (cwmed),cnn,7506,2.4510005116462708
+cnn_C_minus_N_head_tensornorm_cwmed,C - N_head_tensornorm (cwmed),cnn,7507,1.2849998474121094
+cnn_C_minus_N_head_tensornorm_cwmed,C - N_head_tensornorm (cwmed),cnn,7508,1.7409992218017578
+cnn_H_fc2_minus_N_head_tensornorm_cwmed,H_fc2 - N_head_tensornorm (cwmed),cnn,7501,1.5119993686676096
+cnn_H_fc2_minus_N_head_tensornorm_cwmed,H_fc2 - N_head_tensornorm (cwmed),cnn,7502,1.6659995913505483
+cnn_H_fc2_minus_N_head_tensornorm_cwmed,H_fc2 - N_head_tensornorm (cwmed),cnn,7503,1.6109997034072876
+cnn_H_fc2_minus_N_head_tensornorm_cwmed,H_fc2 - N_head_tensornorm (cwmed),cnn,7504,1.561000943183899
+cnn_H_fc2_minus_N_head_tensornorm_cwmed,H_fc2 - N_head_tensornorm (cwmed),cnn,7505,1.5459996461868357
+cnn_H_fc2_minus_N_head_tensornorm_cwmed,H_fc2 - N_head_tensornorm (cwmed),cnn,7506,2.220000922679894
+cnn_H_fc2_minus_N_head_tensornorm_cwmed,H_fc2 - N_head_tensornorm (cwmed),cnn,7507,1.044999361038201
+cnn_H_fc2_minus_N_head_tensornorm_cwmed,H_fc2 - N_head_tensornorm (cwmed),cnn,7508,1.3279992341995168
+rn_L_minus_C_umean,L - C (umean),rn,7401,-2.0249995589256287
+rn_L_minus_C_umean,L - C (umean),rn,7402,-2.283000051975243
+rn_L_minus_C_umean,L - C (umean),rn,7403,-2.47700035572052
+rn_L_minus_C_umean,L - C (umean),rn,7404,-2.8759992122650075
+rn_L_minus_C_umean,L - C (umean),rn,7405,-5.607999861240394
+rn_L_minus_C_umean,L - C (umean),rn,7406,-4.171999692916877
+rn_L_minus_C_umean,L - C (umean),rn,7407,-2.232000231742859
+rn_L_minus_C_umean,L - C (umean),rn,7408,-1.5459990501403809
+rn_L_minus_C_umean,L - C (umean),rn,7409,-2.2830000519752502
+rn_L_minus_C_umean,L - C (umean),rn,7410,-1.2109994888305664
+rn_L_minus_H_head_rn_umean,L - H_head_rn (umean),rn,7401,0.35700052976608276
+rn_L_minus_H_head_rn_umean,L - H_head_rn (umean),rn,7402,0.3149998188018799
+rn_L_minus_H_head_rn_umean,L - H_head_rn (umean),rn,7403,-1.132000982761383
+rn_L_minus_H_head_rn_umean,L - H_head_rn (umean),rn,7404,-1.172000765800469
+rn_L_minus_H_head_rn_umean,L - H_head_rn (umean),rn,7405,-1.33999973535537
+rn_L_minus_H_head_rn_umean,L - H_head_rn (umean),rn,7406,-1.2469998002052307
+rn_L_minus_H_head_rn_umean,L - H_head_rn (umean),rn,7407,-0.9529992938041687
+rn_L_minus_H_head_rn_umean,L - H_head_rn (umean),rn,7408,-0.09599953889846802
+rn_L_minus_H_head_rn_umean,L - H_head_rn (umean),rn,7409,-0.4750007390975952
+rn_L_minus_H_head_rn_umean,L - H_head_rn (umean),rn,7410,-0.18199950456619973
+rn_C_minus_H_head_rn_umean,C - H_head_rn (umean),rn,7401,2.3820000886917114
+rn_C_minus_H_head_rn_umean,C - H_head_rn (umean),rn,7402,2.597999870777123
+rn_C_minus_H_head_rn_umean,C - H_head_rn (umean),rn,7403,1.344999372959137
+rn_C_minus_H_head_rn_umean,C - H_head_rn (umean),rn,7404,1.7039984464645386
+rn_C_minus_H_head_rn_umean,C - H_head_rn (umean),rn,7405,4.268000125885024
+rn_C_minus_H_head_rn_umean,C - H_head_rn (umean),rn,7406,2.9249998927116465
+rn_C_minus_H_head_rn_umean,C - H_head_rn (umean),rn,7407,1.2790009379386902
+rn_C_minus_H_head_rn_umean,C - H_head_rn (umean),rn,7408,1.4499995112419128
+rn_C_minus_H_head_rn_umean,C - H_head_rn (umean),rn,7409,1.807999312877655
+rn_C_minus_H_head_rn_umean,C - H_head_rn (umean),rn,7410,1.0289999842643667
+rn_L_minus_C_cwmed,L - C (cwmed),rn,7401,-3.5829997062683105
+rn_L_minus_C_cwmed,L - C (cwmed),rn,7402,-3.3929991722107005
+rn_L_minus_C_cwmed,L - C (cwmed),rn,7403,-3.6720001697540283
+rn_L_minus_C_cwmed,L - C (cwmed),rn,7404,-3.0970004200935364
+rn_L_minus_C_cwmed,L - C (cwmed),rn,7405,-3.6170002818107605
+rn_L_minus_C_cwmed,L - C (cwmed),rn,7406,-5.39400041103363
+rn_L_minus_C_cwmed,L - C (cwmed),rn,7407,-4.591999053955078
+rn_L_minus_C_cwmed,L - C (cwmed),rn,7408,-2.7310004830360413
+rn_L_minus_C_cwmed,L - C (cwmed),rn,7409,-3.895999789237976
+rn_L_minus_C_cwmed,L - C (cwmed),rn,7410,-2.769000232219696
+rn_L_minus_H_head_rn_cwmed,L - H_head_rn (cwmed),rn,7401,-2.183999717235565
+rn_L_minus_H_head_rn_cwmed,L - H_head_rn (cwmed),rn,7402,-1.8029996752738953
+rn_L_minus_H_head_rn_cwmed,L - H_head_rn (cwmed),rn,7403,-1.3059994578361511
+rn_L_minus_H_head_rn_cwmed,L - H_head_rn (cwmed),rn,7404,-1.5269997715950012
+rn_L_minus_H_head_rn_cwmed,L - H_head_rn (cwmed),rn,7405,-0.9640002250671387
+rn_L_minus_H_head_rn_cwmed,L - H_head_rn (cwmed),rn,7406,-1.1090001463890076
+rn_L_minus_H_head_rn_cwmed,L - H_head_rn (cwmed),rn,7407,-0.8459994196891785
+rn_L_minus_H_head_rn_cwmed,L - H_head_rn (cwmed),rn,7408,-1.1820003390312195
+rn_L_minus_H_head_rn_cwmed,L - H_head_rn (cwmed),rn,7409,-0.9379997849464417
+rn_L_minus_H_head_rn_cwmed,L - H_head_rn (cwmed),rn,7410,-0.8650001883506775
+rn_C_minus_H_head_rn_cwmed,C - H_head_rn (cwmed),rn,7401,1.3989999890327454
+rn_C_minus_H_head_rn_cwmed,C - H_head_rn (cwmed),rn,7402,1.5899994969368052
+rn_C_minus_H_head_rn_cwmed,C - H_head_rn (cwmed),rn,7403,2.366000711917877
+rn_C_minus_H_head_rn_cwmed,C - H_head_rn (cwmed),rn,7404,1.5700006484985352
+rn_C_minus_H_head_rn_cwmed,C - H_head_rn (cwmed),rn,7405,2.653000056743622
+rn_C_minus_H_head_rn_cwmed,C - H_head_rn (cwmed),rn,7406,4.285000264644623
+rn_C_minus_H_head_rn_cwmed,C - H_head_rn (cwmed),rn,7407,3.7459996342658997
+rn_C_minus_H_head_rn_cwmed,C - H_head_rn (cwmed),rn,7408,1.5490001440048218
+rn_C_minus_H_head_rn_cwmed,C - H_head_rn (cwmed),rn,7409,2.9580000042915344
+rn_C_minus_H_head_rn_cwmed,C - H_head_rn (cwmed),rn,7410,1.9040000438690186
